@@ -14,7 +14,7 @@ import { IconPhone, IconArrowRight, IconCheck, IconMapPin } from "@/components/s
 
 const SERVICES_TITLE = "Electrical Services in Phoenix, AZ | Arizona Electric";
 const SERVICES_DESC =
-  "Explore residential electrical service information across Phoenix, AZ — panel upgrades, rewiring, ceiling fans, lighting, breaker repair and maintenance. schedule your service.";
+  "Explore residential electrical services across Phoenix, AZ — panel upgrades, rewiring, ceiling fans, lighting, breaker repair, and maintenance. Call (480) 806-1832.";
 
 export const Route = createFileRoute("/services/")({
   head: () => ({

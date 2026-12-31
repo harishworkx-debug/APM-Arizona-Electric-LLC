@@ -37,7 +37,7 @@ const HERO =
 
 const HOME_TITLE = "Electrician in Phoenix, AZ | Arizona Electric";
 const HOME_DESC =
-  "Residential electrical service information for homeowners in Phoenix, Tempe, Mesa, Scottsdale, Chandler and Glendale, AZ. schedule your service for panel upgrades, rewiring, lighting, ceiling fans and breaker repair.";
+  "Licensed residential electrician serving Phoenix, Tempe, Mesa, Scottsdale, Chandler & Glendale, AZ. Panel upgrades, rewiring, lighting, ceiling fans & breaker repair. Call (480) 806-1832.";
 
 export const Route = createFileRoute("/")({
   head: () => ({

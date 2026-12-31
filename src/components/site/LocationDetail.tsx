@@ -252,7 +252,7 @@ export function LocationDetail({ location: l }: { location: Location }) {
             <div className="rounded-3xl bg-secondary text-white p-8 md:p-10 shadow-elegant">
               <span className="eyebrow bg-white/10 border-white/20 text-white">Why Choose Us</span>
               <h3 className="mt-3 text-2xl md:text-3xl font-bold text-white">
-                Why {l.city} Homeowners Trust APM Arizona Electric LLC
+                Why {l.city} Homeowners Trust {BUSINESS.name}
               </h3>
               <ul className="mt-6 space-y-3.5">
                 {l.whyUs.map((b) => (
@@ -417,7 +417,7 @@ export function LocationDetail({ location: l }: { location: Location }) {
         <div className="container-x">
           <div className="overflow-hidden rounded-3xl border border-border shadow-elegant">
             <iframe
-              title={`APM Arizona Electric LLC service area map for ${l.city}, AZ`}
+              title={`${BUSINESS.name} service area map for ${l.city}, AZ`}
               src={BUSINESS.mapEmbed}
               width="100%"
               height="450"

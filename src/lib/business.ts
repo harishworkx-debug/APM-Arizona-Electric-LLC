@@ -62,9 +62,9 @@ export const SERVICES: Service[] = [
     slug: "residential-electrical-phoenix-az",
     title: "Residential Electrical Services",
     navLabel: "Residential Electrical",
-    metaTitle: "Residential Electrician in Phoenix, AZ | Arizona Electric",
+    metaTitle: "Residential Electrician Phoenix, AZ | Home Electrical Repair",
     metaDescription:
-      "Licensed residential electrician in Phoenix, AZ. Breaker panel upgrades, whole-home rewiring, EV chargers, outlets & safety inspections. Call (480) 806-1832.",
+      "Need a residential electrician in Phoenix, AZ? Explore electrical repairs, wiring, lighting, breaker and panel upgrades. Call (480) 806-1832.",
     h1: "Residential Electrician in Phoenix, AZ",
     short: "Complete home electrical repairs, panel upgrades, and code-compliant installations.",
     description:
@@ -147,9 +147,9 @@ export const SERVICES: Service[] = [
     slug: "ceiling-fan-installation-phoenix-az",
     title: "Ceiling Fan Installation & Replacement",
     navLabel: "Ceiling Fan Installation",
-    metaTitle: "Ceiling Fan Installation in Phoenix, AZ | Arizona Electric",
+    metaTitle: "Ceiling Fan Installation Phoenix, AZ | Arizona Electric",
     metaDescription:
-      "Ceiling fan installation and replacement in Phoenix, AZ. Metal fan-rated bracing, high-ceiling and outdoor installations, and wobble-free balancing. Call (480) 806-1832.",
+      "Looking for ceiling fan installation in Phoenix? Get professional fan mounting, replacement, wiring and balancing. Request an electrical estimate today.",
     h1: "Ceiling Fan Installation in Phoenix, AZ",
     short: "Cool your home efficiently with properly braced, wobble-free ceiling fans.",
     description:
@@ -325,9 +325,9 @@ export const SERVICES: Service[] = [
     slug: "circuit-breaker-repair-phoenix-az",
     title: "Circuit Breaker Troubleshooting & Repairs",
     navLabel: "Circuit Breaker Repair",
-    metaTitle: "Circuit Breaker Repair in Phoenix, AZ | Arizona Electric",
+    metaTitle: "Circuit Breaker Repair Phoenix, AZ | Licensed Electrician",
     metaDescription:
-      "Circuit breaker repair and electrical panel troubleshooting in Phoenix, AZ. Diagnosis for tripping breakers, buzzing panels, and worn bus bars. Call (480) 806-1832.",
+      "Need circuit breaker repair in Phoenix, AZ? Get professional breaker troubleshooting, panel diagnostics and safe electrical repairs. Call (480) 806-1832.",
     h1: "Circuit Breaker Repair in Phoenix, AZ",
     short: "Accurate diagnostics and code-compliant repairs for tripping breakers and panels.",
     description:
@@ -1434,7 +1434,7 @@ export const LOCATIONS: Location[] = [
     availability: [
       "Priority dispatch for complete loss-of-power and burning odor emergencies",
       "City of Phoenix building permits pulled and inspector walkthroughs handled",
-      "Scheduled morning appointments (7:00 AM – 7:00 PM) to beat extreme summer attic heat",
+      "Scheduled morning appointments (7:00 AM – 4:00 PM Mon–Fri, 8:00 AM – 1:00 PM Sat) to beat extreme summer attic heat",
       "Coordination with APS and SRP for utility meter disconnects and service entrance upgrades",
     ],
     whyUs: [
@@ -1507,9 +1507,9 @@ export const LOCATIONS: Location[] = [
     slug: "electrician-mesa-az",
     city: "Mesa",
     navLabel: "Mesa",
-    metaTitle: "Electrician in Mesa, AZ | Arizona Electric",
+    metaTitle: "Electrician in Mesa, AZ | Electrical Repair & Panel Upgrades",
     metaDescription:
-      "Trusted residential electrician serving Mesa, AZ from Dobson Ranch to Eastmark. Breaker panel replacements, EV chargers, patio fans & snowbird remote coordination. Call (480) 806-1832.",
+      "Looking for an electrician in Mesa, AZ? Get residential electrical repairs, panel upgrades, EV charger wiring and ceiling fan installation.",
     h1: "Electrician in Mesa, AZ",
     blurb:
       "Residential electrical repairs, breaker panel upgrades, and EV charger installations across Mesa — from established Dobson Ranch properties to growing Eastmark master-planned homes.",
@@ -1604,9 +1604,9 @@ export const LOCATIONS: Location[] = [
     slug: "electrician-scottsdale-az",
     city: "Scottsdale",
     navLabel: "Scottsdale",
-    metaTitle: "Electrician in Scottsdale, AZ | Arizona Electric",
+    metaTitle: "Electrician Scottsdale, AZ | Residential Electrical Services",
     metaDescription:
-      "Premier residential electrician serving Scottsdale, AZ from Old Town to Troon & DC Ranch. Architectural lighting, Lutron smart controls, panel upgrades & landscape power. Call (480) 806-1832.",
+      "Looking for a Scottsdale electrician? Explore panel upgrades, lighting installation, EV charging and residential electrical repairs.",
     h1: "Electrician in Scottsdale, AZ",
     blurb:
       "Precision electrical contracting for Scottsdale luxury homes — architectural recessed lighting, Lutron smart control integration, custom landscape illumination, and panel capacity expansions.",
@@ -1701,9 +1701,9 @@ export const LOCATIONS: Location[] = [
     slug: "electrician-tempe-az",
     city: "Tempe",
     navLabel: "Tempe",
-    metaTitle: "Electrician in Tempe, AZ | Arizona Electric",
+    metaTitle: "Electrician in Tempe, AZ | Local Electrical Services",
     metaDescription:
-      "Licensed residential electrician headquartered in Tempe, AZ at 1216 W Hermosa Dr. Fastest response for repairs, panel upgrades, ASU rental turnovers & ceiling fans. Call (480) 806-1832.",
+      "Need an electrician in Tempe, AZ? Get help with electrical repairs, breaker panels, wiring, lighting and home electrical installations.",
     h1: "Electrician in Tempe, AZ",
     blurb:
       "Local electrical service straight from our Tempe headquarters on W Hermosa Dr — fast response for neighborhood homeowners, student rental property managers, and mid-century renovations.",
@@ -2586,13 +2586,13 @@ export const localBusinessSchema = () => ({
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
       opens: "07:00",
-      closes: "19:00",
+      closes: "16:00",
     },
     {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: "Saturday",
-      opens: "07:00",
-      closes: "19:00",
+      opens: "08:00",
+      closes: "13:00",
     },
   ],
   aggregateRating: {
